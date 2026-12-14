@@ -1,0 +1,89 @@
+{
+  "tasks": {
+    "OP": {
+      "task": "Object Recognition",
+      "correct": 287,
+      "total": 367,
+      "no_answer": 0,
+      "accuracy": 78.2
+    },
+    "CR": {
+      "task": "Causal Reasoning",
+      "correct": 81,
+      "total": 128,
+      "no_answer": 0,
+      "accuracy": 63.28
+    },
+    "CS": {
+      "task": "Clips Summarize",
+      "correct": 275,
+      "total": 317,
+      "no_answer": 0,
+      "accuracy": 86.75
+    },
+    "ATP": {
+      "task": "Attribute Recognition",
+      "correct": 247,
+      "total": 306,
+      "no_answer": 1,
+      "accuracy": 80.72
+    },
+    "EU": {
+      "task": "Event Understanding",
+      "correct": 129,
+      "total": 161,
+      "no_answer": 1,
+      "accuracy": 80.12
+    },
+    "TR": {
+      "task": "Text-Rich Understanding",
+      "correct": 235,
+      "total": 321,
+      "no_answer": 0,
+      "accuracy": 73.21
+    },
+    "PR": {
+      "task": "Prospective Reasoning",
+      "correct": 82,
+      "total": 108,
+      "no_answer": 0,
+      "accuracy": 75.93
+    },
+    "SU": {
+      "task": "Spatial Understanding",
+      "correct": 166,
+      "total": 246,
+      "no_answer": 0,
+      "accuracy": 67.48
+    },
+    "ACP": {
+      "task": "Action Recognition",
+      "correct": 246,
+      "total": 353,
+      "no_answer": 0,
+      "accuracy": 69.69
+    },
+    "CT": {
+      "task": "Counting",
+      "correct": 36,
+      "total": 193,
+      "no_answer": 0,
+      "accuracy": 18.65
+    }
+  },
+  "complete": true,
+  "all": {
+    "correct": 1784,
+    "total": 2500,
+    "no_answer": 2,
+    "accuracy": 71.36,
+    "mean_of_task_accuracies": 69.4,
+    "accuracy_when_answered": 71.42,
+    "errors": 2,
+    "model_calls": 54972,
+    "frames": 94960,
+    "frames_after_question": 54972,
+    "high_after_question": 53280,
+    "median_wait_seconds": 6.0
+  }
+}

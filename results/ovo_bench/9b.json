@@ -1,0 +1,76 @@
+{
+  "learned": {
+    "complete": true,
+    "counts": {
+      "STU": {
+        "correct": 103,
+        "total": 178,
+        "no_answer": 4
+      },
+      "OJR": {
+        "correct": 148,
+        "total": 184,
+        "no_answer": 5
+      },
+      "ATR": {
+        "correct": 87,
+        "total": 116,
+        "no_answer": 1
+      },
+      "FPD": {
+        "correct": 79,
+        "total": 101,
+        "no_answer": 3
+      },
+      "ACR": {
+        "correct": 69,
+        "total": 109,
+        "no_answer": 3
+      },
+      "OCR": {
+        "correct": 119,
+        "total": 149,
+        "no_answer": 2
+      },
+      "CRR": {
+        "correct": 113,
+        "total": 240,
+        "no_answer": 0,
+        "episodes": 48
+      },
+      "SSR": {
+        "correct": 350,
+        "total": 629,
+        "no_answer": 0,
+        "episodes": 42
+      },
+      "REC": {
+        "correct": 178,
+        "total": 698,
+        "no_answer": 26,
+        "episodes": 82
+      }
+    },
+    "realtime_avg": 72.44771617264304,
+    "forward_avg": 42.742881723793566,
+    "model_calls": 27230,
+    "model_call_seconds": 12074,
+    "turn_kinds": {
+      "silence": 25461,
+      "answer": 1769
+    },
+    "error_lines": 0,
+    "encoding_selfchecks_passed": 551,
+    "realtime_first_answer_delay_s": {
+      "median": 5.0,
+      "q1": 5.0,
+      "q3": 10.0,
+      "max": 10.0
+    },
+    "realtime_answers_on_last_allowed_frame": 283,
+    "realtime_answered": 819,
+    "realtime_frames": 15029,
+    "realtime_high_tokens": 14211,
+    "realtime_stream_seconds": 6125
+  }
+}
